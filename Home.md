@@ -14,7 +14,7 @@ The `execute` method runs on each document. The document is bound to the variabl
 
 `src/main/java/mypackage/MyPipeline.java` is code that makes a ready made application available in the GUI when you load the plugin. If you right click on "Applications" and select "Ready Made Applications", your application will appear there. An example application is included in the `application` directory. It is entirely optional, but nice to have in some cases. The screenshot below shows how the application will appear in GATE Developer.
 
-![GATE Developer ready made application screenshot](https://github.com/GateNLP/template-gateplugin/blob/master/images/ready-made-app.png "GATE Developer ready made application screenshot")
+![GATE Developer ready made application screenshot](https://raw.githubusercontent.com/wiki/GateNLP/template-gateplugin/images/ready-made-app.png "GATE Developer ready made application screenshot")
 
 Example tests are also included. In addition to illustrating how you can write tests for your plugin, these also provide an example of working with GATE applications and documents via the API, for example to embed your GATE work in a larger Java application.
 
